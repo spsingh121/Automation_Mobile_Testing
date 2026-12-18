@@ -1,0 +1,22 @@
+# Compiled Java artifacts
+*.class
+out/
+target/
+build/
+
+# IDE metadata
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Local logs & dumps (e.g. adb logcat captures)
+*.log
+lofile.txt
+logfile.txt
+
+# OS artifacts
+.DS_Store
+Thumbs.db
